@@ -1,0 +1,35 @@
+{
+  "name": "humanize-comments",
+  "version": "0.1.0",
+  "description": "Strip robotic AI comments and inject tired human developer energy — safely.",
+  "type": "module",
+  "bin": {
+    "humanize-comments": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "assets/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check bin/cli.js src/*.js test/*.js",
+    "test": "node --test test/*.test.js",
+    "start": "node ./bin/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "comments",
+    "llm",
+    "skill",
+    "developer-tools",
+    "cli",
+    "satire"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
