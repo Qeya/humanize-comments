@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="736" viewBox="0 0 860 736" role="img" aria-label="humanize-comments dry-run terminal output">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="736" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M0 12 Q0 0 12 0 H848 Q860 0 860 12 V40 H0 Z" fill="#161b22"/>
+  <line x1="0" y1="40" x2="860" y2="40" stroke="#21262d" stroke-width="1"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+  <text x="430" y="25" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">humanize-comments — zsh</text>
+  <text x="24" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3" font-weight="600">npx humanize-comments webhook.js --dry-run --friday-5pm</tspan></text>
+  <text x="24" y="114" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">--- a/webhook.js</text>
+  <text x="24" y="136" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">+++ b/webhook.js</text>
+  <text x="24" y="158" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">  // SPDX-License-Identifier: MIT</text>
+  <rect x="8" y="165" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="180" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">- // Import the required built-in modules</text>
+  <text x="24" y="202" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">  import crypto from &#x27;node:crypto&#x27;;</text>
+  <text x="24" y="224" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">@@ ... @@</text>
+  <text x="24" y="246" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">  export function getRetryDelay(attempt) {</text>
+  <rect x="8" y="253" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="268" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-   // Initialize the base delay variable</text>
+  <text x="24" y="290" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    const baseMs = 250;</text>
+  <rect x="8" y="297" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="312" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-   // Check if the attempt is non-positive</text>
+  <rect x="8" y="319" width="844" height="22" rx="4" fill="rgba(46, 160, 67, 0.14)"/>
+  <text x="24" y="334" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">+   // works on my machine, shipping it</text>
+  <text x="24" y="356" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    if (attempt &lt;= 0) {</text>
+  <rect x="8" y="363" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="378" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-     // Return the base delay</text>
+  <text x="24" y="400" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">      return baseMs;</text>
+  <text x="24" y="422" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    }</text>
+  <text x="24" y="444" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    // @ts-ignore - legacy caller expects capped float</text>
+  <text x="24" y="466" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    return Math.min(delay, 30000);</text>
+  <text x="24" y="488" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">@@ ... @@</text>
+  <rect x="8" y="495" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="510" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-   // Loop through nothing, just compare buffers safely</text>
+  <text x="24" y="532" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    const a = Buffer.from(signature);</text>
+  <text x="24" y="554" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    const b = Buffer.from(expected);</text>
+  <rect x="8" y="561" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="576" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-   // Ensure that both buffers have the same length</text>
+  <rect x="8" y="583" width="844" height="22" rx="4" fill="rgba(46, 160, 67, 0.14)"/>
+  <text x="24" y="598" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">+   // tested once with happy path, lgtm</text>
+  <text x="24" y="620" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    if (a.length !== b.length) return false;</text>
+  <rect x="8" y="627" width="844" height="22" rx="4" fill="rgba(248, 81, 73, 0.12)"/>
+  <text x="24" y="642" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">-   // Return the final timing-safe comparison result</text>
+  <text x="24" y="664" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">    return crypto.timingSafeEqual(a, b);</text>
+  <text x="24" y="708" fill="#d2a8ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">Done [offline, persona=friday-5pm]: would update 1/1 file(s).</text>
+</svg>
