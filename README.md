@@ -1,5 +1,14 @@
 # humanize-comments
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-20+-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js 20+" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-111113?style=flat" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Languages-17+-3776AB?style=flat" alt="17+ Languages" />
+  <img src="https://img.shields.io/badge/LLM-OpenAI_%7C_Anthropic_%7C_Gemini_%7C_Ollama-6E40C9?style=flat" alt="Multi-Provider LLM" />
+  <img src="https://img.shields.io/badge/Agent_Skill-Claude_%7C_Cursor_%7C_Agy-DE5FE9?style=flat" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="MIT License" />
+</p>
+
 Deletes robotic AI comments (`// Initialize the counter variable`) and replaces them with sparse, realistic developer comments — **without touching a single line of code**.
 
 <p align="center">
